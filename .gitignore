@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual envs
+.venv/
+fastapienv/
+
+# IDE
+.idea/
+.vscode/
+
+# Databases
+*.db
+*.sqlite3
+
+# Other local files
+books.py
+books2.py
+requirments.txt
+
